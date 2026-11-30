@@ -60,10 +60,11 @@ Applications of Dijkstra's algorithm:
 
 ## Lab
 
+<!--
 See instructions in [lab-deploying.md](lab-deploying.md)
+-->
+TBA
 
 ### Homework
 
 Follow the instructions at <https://github.com/mikeizbicki/risk>
-
-Due date: 25 April
