@@ -85,7 +85,7 @@
 	path = topic_10_mapreduce/twitter_coronavirus
 	url = https://github.com/mikeizbicki/twitter_coronavirus
 [submodule "topic_11_graphs/risk"]
-	path = future/topic_11_graphs/risk
+	path = topic_11_graphs/risk
 	url = https://github.com/mikeizbicki/risk
 [submodule "topic_00_unix/lab-unix-git"]
 	path = topic_00_unix/lab-unix-git

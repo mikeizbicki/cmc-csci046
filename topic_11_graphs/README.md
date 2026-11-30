@@ -1,6 +1,16 @@
 # Graphs
 
-<img src=graphs.jpg width=400px/>
+**Announcements 30 Nov 2026**
+1. Matrix multiplication runtime
+    1. <https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf>
+    1. <https://news.ycombinator.com/item?id=50637220>
+    1. <https://scottaaronson.blog/?p=10379>
+
+1. Quiz Wednesday on matrix multiplication:
+    1. Notes packet at: <https://github.com/mikeizbicki/quiz/blob/master/quiz_python_in_shell/topic06_matrices.pdf>
+    1. 2 points/problem.
+
+<img src=img/graphs.jpg width=400px/>
 
 Graphs are one of the key unifying concepts in computer science.
 Many problems can be solved by:
