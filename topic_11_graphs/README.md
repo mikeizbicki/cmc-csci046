@@ -32,31 +32,31 @@ Key vocabulary:
 1. label
 1. directed/undirected
 1. path
-1. shortest path
-1. shortest path tree
 1. cycle
 1. acyclic
+1. shortest path
+1. shortest path tree
 
 We will cover three graph algorithms in this class.
 Remarkably, they have essentially the same pseudocode,
 but by swapping which data structure we use,
 we get different algorithms.
 
-| Algorithm | Data Structure | Run Time |
+| Algorithm | ADT (Data Structure) | Run Time ($V$ = vertices, $E$ = edges) |
 | --------- | -------------- | -------- |
-| Depth First Search (DFS) | Stack (list/deque) | O(V + E) |
-| Breadth First Search (BFS) | Queue (deque) | O(V + E) |
-| Dijkstra's Algorithm (shortest path) | Priority Queue (heap) | O( (V + E) log V) |
+| Depth First Search (DFS) | Stack (list/deque) | $O(V + E)$ |
+| Breadth First Search (BFS) | Queue (deque) | $O(V + E)$ |
+| Dijkstra's Algorithm (shortest path) | Priority Queue (heap) | $O( (V + E) \log V)$ |
 
 Textbook reference: [chapter 8](https://runestone.academy/runestone/books/published/pythonds/Graphs/toctree.html)
 
 Applications of Dijkstra's algorithm:
 1. [Google Maps](https://www.google.com/maps/@39.0188644,125.7397457,13555m/data=!3m1!1e3?hl=en)
-1. videogame pathfinding
-1. [Internet routing](https://en.wikipedia.org/wiki/Open_Shortest_Path_First)
-1. <https://expedia.com>
-1. [6 Degrees of Kevin Bacon](https://blogs.ams.org/mathgradblog/2013/11/22/degrees-kevin-bacon/)
-1. [Catching criminals](https://www.researchgate.net/profile/Joseph-Olusina-2/publication/335387366_Journey_to_Crime_Using_Dijkstra%27s_Algorithm/links/5f045b90a6fdcc4ca452fdeb/Journey-to-Crime-Using-Dijkstras-Algorithm.pdf)
+1. <https://expedia.com> - [Delta Airlines flight graph](https://bpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/a/1688/files/2015/09/DeltaUS-Route-map-24mtlxy.png)
+1. [Internet routing](https://en.wikipedia.org/wiki/Open_Shortest_Path_First) - <https://www.submarinecablemap.com/>
+1. [videogame pathfinding](https://www.jdxdev.com/blog/wp-content/uploads/2021/03/astar_path-1024x578.png) - [chess](https://i.pinimg.com/736x/91/c8/f1/91c8f11db855b9838066191020bbc668.jpg) - [tic tac toe](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcmZIcJrH5Wb_P4RJZfy-v47mt5JkOlufscE4Zt6EJKnj6i_MtTVYFxy2F&s=10)
+1. [6 Degrees of Kevin Bacon](https://blogs.ams.org/mathgradblog/2013/11/22/degrees-kevin-bacon/) - [graph image](https://www.readingeagle.com/wp-content/uploads/migration/2014/03/b438966aea73342155c6954f69865263.jpg?w=640)
+1. [Catching criminals](https://www.researchgate.net/profile/Joseph-Olusina-2/publication/335387366_Journey_to_Crime_Using_Dijkstra%27s_Algorithm/links/5f045b90a6fdcc4ca452fdeb/Journey-to-Crime-Using-Dijkstras-Algorithm.pdf) - [Mexican Cartel Social Network Graph](https://www.bakerinstitute.org/sites/default/files/2023-10/USMX-CN-101723-Figure01.png)
 
 ## Lab
 
@@ -68,3 +68,5 @@ TBA
 ### Homework
 
 Follow the instructions at <https://github.com/mikeizbicki/risk>
+
+Code walkthrough video: <https://youtu.be/pnts50_8680>
