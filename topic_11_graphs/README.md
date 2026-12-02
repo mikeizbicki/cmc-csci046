@@ -20,8 +20,17 @@ Many problems can be solved by:
 For example:
 1. Most [GOFAI](https://en.wikipedia.org/wiki/GOFAI) (Good Old Fashioned Artificial Intelliigence) problems fit this pattern.
     Even in the age of ChatGPT, most "AI" problems are GOFAI problems.
-1. Many of the classic SWE (SoftWare Engineer) interview questions fit this pattern.
-    (The other common patterns are divide and conquer and dynamic programming.)
+1. Many of the classic SWE (SoftWare Engineer) leetcode interview questions fit this pattern.
+
+    Idea of the problems:
+    1. Convert the problem into a graph
+    1. Run standard graph algorithm on that graph
+
+    The other common patterns are:
+    1. first sort the data with a clever key
+    1. divide and conquer (binary search, merge sort --- recursion, runtime with master theorem)
+    1. dynamic programming (recursion with memoization)
+
     If you go on to take CSCI148 Graph Algorithms with Prof Sarah Cannon,
     you'll cover these concepts in great detail.
 
