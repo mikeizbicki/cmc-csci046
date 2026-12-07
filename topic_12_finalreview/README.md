@@ -7,6 +7,8 @@ Grades:
 1. No quiz/lab this week
 1. Risk HW (due Tuesday)
 1. Final exam next week
+    1. Current total points = 296
+    1. Final exam = 64 points $\approx$ %21.6
 
 ## Big ideas
 
