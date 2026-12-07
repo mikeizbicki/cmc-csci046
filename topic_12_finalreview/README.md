@@ -1,14 +1,14 @@
-# Wrapup
+# Wrapup / Final Exam Review
 
 <img src=img/733evqt0w4y41.jpg width=400px />
 
-Grades:
+**Announcements 7 Dec 2026:**
 1. Everything graded
 1. No quiz/lab this week
 1. Risk HW (due Tuesday)
 1. Final exam next week
     1. Current total points = 296
-    1. Final exam = 64 points $\approx$ %21.6
+    1. Final exam = 64 points $\approx$ 21.6%
 
 ## Big ideas
 
@@ -17,10 +17,34 @@ Grades:
    Focus on real-world program development
 
     1. git
-    1. test driven development (+ continuous integration)
     1. open source
+
+        <img src=img/stole-code.png width=300px />
+
+    1. test driven development (+ continuous integration)
+
+        <img src=img/tests.jpg width=300px />
+
+        <br />
+        
+        <img src=img/unit-tests.jpg width=300px />
+
+        <br />
+
+        <imgs src=img/gree.jpg width=300px />
+
     1. MapReduce
+
+        <img src=img/mapreduce.jpg width=300px />
+
     1. bash scripting (see [Toy Story 2 deleted by bad glob](https://thenextweb.com/news/how-pixars-toy-story-2-was-deleted-twice-once-by-technology-and-again-for-its-own-good))
+
+        <img src=img/bash.jpg width=300px />
+
+    1. basics of AI coding
+
+        <img src=img/chatgpt.jpg width=300px />
+
     <!--
     1. unicode and non-English languages
     1. creating/publishing python libraries
@@ -64,6 +88,10 @@ Grades:
     1. data scientists don't usually care about these details
 
         <img src=img/first-time.jpg width=300px />
+
+        <br>
+        
+        <img src=img/compilers.jpg width=300px />
 
 1. Big-O/Omega/Theta are general purpose mathematical functions, and not specific to runtimes
 
