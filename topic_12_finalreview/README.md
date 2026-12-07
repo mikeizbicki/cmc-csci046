@@ -31,7 +31,7 @@
 
         <br />
 
-        <imgs src=img/gree.jpg width=300px />
+        <imgs src=img/green.jpg width=300px />
 
     1. MapReduce
 
