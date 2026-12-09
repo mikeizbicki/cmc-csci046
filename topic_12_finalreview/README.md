@@ -141,6 +141,7 @@
 
     1. Solve a master theorem recurrence
         1. probably "blended into" the python code question above
+        1. recurrences are likely to come from <https://github.com/mikeizbicki/lab-master-theorem>
 
     1. Explain how BST/AVLTree/Heap work
         1. No code, just draw pictures and explain the invariants
